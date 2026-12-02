@@ -9,6 +9,12 @@
   </head>
   <body>
     <a class="skip" href="#main">skip to content</a>
+    <nav class="page-nav" aria-label="Portfolio sections">
+      <a href="#home" aria-current="page">home</a>
+      <a href="#work">work</a>
+      <a href="#about">about</a>
+      <a href="#guestbook">guestbook</a>
+    </nav>
     <div class="portfolio-shell">
       <header class="identity">
         <a href="#home" class="wordmark" aria-label="Cinthya Xivir Perez, home">Cinthya<br>Xivir Perez</a>
@@ -69,22 +75,20 @@
         <!-- Work: cards open the descriptions in script.js -->
         <section class="page work-page" id="work" aria-labelledby="workHeading" hidden>
           <div class="page-heading">
-            <p class="kicker">things i've built & been part of</p>
             <h1 id="workHeading">Work & experience</h1>
             <p>Click an entry for a little more about my role.</p>
           </div>
           <div class="work-grid">
-            <button class="work-card" data-entry="xivir"><span class="entry-index">01 <span>project</span></span><span class="work-art art-xivir"><span class="art-wordmark">xivir</span><span class="art-caption">my little space on the web</span></span><span class="entry-title">Xivir <span>↗</span></span><span class="entry-role">Personal portfolio website</span></button>
-            <button class="work-card" data-entry="oasis"><span class="entry-index">02 <span>experience</span></span><span class="work-art art-oasis"><span class="art-code">&lt;/&gt;</span><span class="art-wordmark small">OASIS</span><span class="art-caption">UNC Arts & Sciences</span></span><span class="entry-title">OASIS <span>↗</span></span><span class="entry-role">IT Support Specialist</span></button>
-            <button class="work-card" data-entry="shpe"><span class="entry-index">03 <span>leadership</span></span><span class="work-art art-shpe"><span class="art-wordmark">SHPE</span><span class="art-caption">community, connected</span></span><span class="entry-title">SHPE <span>↗</span></span><span class="entry-role">Outreach Director</span></button>
-            <button class="work-card" data-entry="solhacks"><span class="entry-index">04 <span>leadership</span></span><span class="work-art art-solhacks"><span class="art-wordmark small">SolHacks</span><span class="art-caption">people behind the hackathon</span></span><span class="entry-title">SolHacks <span>↗</span></span><span class="entry-role">Volunteer Programming Director</span></button>
-            <button class="work-card" data-entry="gwc"><span class="entry-index">05 <span>leadership</span></span><span class="work-art art-gwc"><span class="art-wordmark stacked">girls<br>who code<span>_</span></span><span class="art-caption">outreach & engagement</span></span><span class="entry-title">Girls Who Code <span>↗</span></span><span class="entry-role">Professional Development Marketing Director</span></button>
+            <button class="work-card" data-entry="xivir"><span class="work-art art-xivir"><span class="art-wordmark">xivir</span><span class="art-caption">my little space on the web</span></span><span class="entry-title">Xivir <span>↗</span></span><span class="entry-role">Personal portfolio website</span></button>
+            <button class="work-card" data-entry="oasis"><span class="work-art art-oasis"><span class="art-code">&lt;/&gt;</span><span class="art-wordmark small">OASIS</span><span class="art-caption">UNC Arts & Sciences</span></span><span class="entry-title">OASIS <span>↗</span></span><span class="entry-role">IT Support Specialist</span></button>
+            <button class="work-card" data-entry="shpe"><span class="work-art art-shpe"><span class="art-wordmark">SHPE</span><span class="art-caption">community, connected</span></span><span class="entry-title">SHPE <span>↗</span></span><span class="entry-role">Outreach Director</span></button>
+            <button class="work-card" data-entry="solhacks"><span class="work-art art-solhacks"><span class="art-wordmark small">SolHacks</span><span class="art-caption">people behind the hackathon</span></span><span class="entry-title">SolHacks <span>↗</span></span><span class="entry-role">Volunteer Programming Director</span></button>
+            <button class="work-card" data-entry="gwc"><span class="work-art art-gwc"><span class="art-wordmark stacked">girls<br>who code<span>_</span></span><span class="art-caption">outreach & engagement</span></span><span class="entry-title">Girls Who Code <span>↗</span></span><span class="entry-role">Professional Development Marketing Director</span></button>
           </div>
         </section>
         <!-- About: education and skills -->
         <section class="page about-page" id="about" aria-labelledby="aboutHeading" hidden>
           <div class="page-heading">
-            <p class="kicker">a little more about me</p>
             <h1 id="aboutHeading">Learning & connecting</h1>
           </div>
           <div class="about-block">
@@ -136,19 +140,12 @@
         <!-- Guestbook: placeholder for this static version -->
         <section class="page guestbook-page" id="guestbook" aria-labelledby="guestbookHeading" hidden>
           <div class="page-heading">
-            <p class="kicker">a little hello goes a long way</p>
             <h1 id="guestbookHeading">Guestbook</h1>
           </div>
           <p class="guestbook-empty">The guestbook is coming soon.</p>
         </section>
       </main>
     </div>
-    <nav class="page-nav" aria-label="Portfolio sections">
-      <a href="#home" aria-current="page">home</a>
-      <a href="#work">work</a>
-      <a href="#about">about</a>
-      <a href="#guestbook">guestbook</a>
-    </nav>
     <footer>
       <button id="credits" aria-label="View design and cursor credits">credits</button>
     </footer>

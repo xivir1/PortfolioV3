@@ -30,6 +30,7 @@
 
 body {
   margin: 0;
+  padding-top: 88px;
   background: var(--paper);
   color: var(--ink);
   font: 15px/1.65 "Lunero Med",Arial,sans-serif;
@@ -95,12 +96,12 @@ button,a {
   grid-template-columns: 260px minmax(0,1fr);
   gap: clamp(60px,8vw,132px);
   padding: 58px 54px 140px;
-  min-height: 100vh;
+  min-height: calc(100vh - 88px);
 }
 
 .identity {
   position: sticky;
-  top: 58px;
+  top: 100px;
   height: fit-content;
 }
 
@@ -244,10 +245,6 @@ h1>span {
   margin: 0 0 10px;
 }
 
-.page-heading .kicker {
-  margin-bottom: 9px;
-}
-
 .page-heading>p:last-child:not(.kicker) {
   font-size: 13px;
   color: var(--muted);
@@ -271,20 +268,6 @@ h1>span {
   min-width: 0;
   border: 0;
   padding: 0;
-}
-
-.entry-index {
-  display: flex;
-  justify-content: space-between;
-  width: 100%;
-  font: 13px "Bubble Stone",monospace;
-  margin-bottom: 8px;
-  color: var(--accent);
-}
-
-.entry-index>span {
-  font-size: 11px;
-  color: var(--muted);
 }
 
 .work-art {
@@ -474,7 +457,7 @@ h1>span {
 .page-nav {
   position: fixed;
   left: 50%;
-  bottom: 30px;
+  top: 24px;
   transform: translateX(-50%);
   display: flex;
   gap: 4px;
@@ -682,7 +665,7 @@ dialog::backdrop {
     padding: 45px 35px 140px;
   }
   .identity {
-    top: 45px;
+    top: 100px;
   }
   .identity-rule {
     width: 200px;
@@ -722,10 +705,13 @@ dialog::backdrop {
 }
 
 @media (max-width:760px) {
+  body {
+    padding-top: 80px;
+  }
   .portfolio-shell {
     display: block;
     padding: 36px 26px 135px;
-    min-height: 100dvh;
+    min-height: calc(100dvh - 80px);
   }
   .identity {
     position: relative;
@@ -816,12 +802,6 @@ dialog::backdrop {
     font-size: 22px;
     margin-bottom: 7px;
   }
-  .entry-index {
-    font-size: 12px;
-  }
-  .entry-index>span {
-    font-size: 9px;
-  }
   .entry-title {
     font-size: 17px;
     margin-top: 10px;
@@ -830,7 +810,7 @@ dialog::backdrop {
     font-size: 10px;
   }
   .page-nav {
-    bottom: 22px;
+    top: 16px;
     padding: 5px;
   }
   .page-nav a {
